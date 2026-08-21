@@ -1,0 +1,23 @@
+year,stage,team1,team2,score1,score2,winner,decided_by_penalties,penalty_score1,penalty_score2
+1930,Final,Uruguay,Argentina,4,2,Uruguay,false,,
+1950,Deciding Match,Uruguay,Brazil,2,1,Uruguay,false,,
+1954,Final,West Germany,Hungary,3,2,West Germany,false,,
+1958,Final,Brazil,Sweden,5,2,Brazil,false,,
+1962,Final,Brazil,Czechoslovakia,3,1,Brazil,false,,
+1966,Final,England,West Germany,4,2,England,false,,
+1970,Final,Brazil,Italy,4,1,Brazil,false,,
+1974,Final,West Germany,Netherlands,2,1,West Germany,false,,
+1978,Final,Argentina,Netherlands,3,1,Argentina,false,,
+1982,Final,Italy,West Germany,3,1,Italy,false,,
+1986,Final,Argentina,West Germany,3,2,Argentina,false,,
+1990,Final,West Germany,Argentina,1,0,West Germany,false,,
+1994,Final,Brazil,Italy,0,0,Brazil,true,3,2
+1998,Final,France,Brazil,3,0,France,false,,
+2002,Final,Brazil,Germany,2,0,Brazil,false,,
+2006,Final,Italy,France,1,1,Italy,true,5,3
+2010,Final,Spain,Netherlands,1,0,Spain,false,,
+2014,Semifinal,Germany,Brazil,7,1,Germany,false,,
+2014,Final,Germany,Argentina,1,0,Germany,false,,
+2018,Final,France,Croatia,4,2,France,false,,
+2022,Final,Argentina,France,3,3,Argentina,true,4,2
+2026,Final,Spain,Argentina,1,0,Spain,false,,
